@@ -13,7 +13,7 @@
     <link rel="shortcut icon" href="../favicon.ico">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
-    <meta name="theme-color" content="#3F6F64">
+    <meta name="theme-color" content="#3f6f64">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
@@ -31,9 +31,10 @@
     <meta name="twitter:image" content="https://aolado.com.br/assets/og-image.png">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/demos.css">
-
+    <link rel="stylesheet" href="../css/demos-visual.css">
+    <link rel="preload" as="image" href="../assets/demos/clinica/hero-900.webp" imagesrcset="../assets/demos/clinica/hero-900.webp 900w, ../assets/demos/clinica/hero.webp 1600w" imagesizes="100vw" fetchpriority="high">
   </head>
-  <body class="theme-clinica">
+  <body class="vdemo v-clin">
     <div class="demo-banner">
       <div class="wrap">
         <p><strong>Demonstração da Ao Lado.</strong> Projeto fictício — não representa um cliente real nem resultados obtidos.</p>
@@ -45,48 +46,81 @@
     </div>
     <header class="demo-site-header">
       <div class="wrap">
-        <a class="demo-brand" href="clinica.html">Clara Saúde</a>
-        <a class="btn btn-primary" href="#agendar">Agendar consulta</a>
+        <a class="demo-brand" href="clinica.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 22l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>Clara Saúde</a>
+        <nav class="header-links" aria-label="Seções">
+          <a href="#espaco">O espaço</a>
+          <a href="#equipe">Equipe</a>
+          <a href="#assistente-clinica">Assistente</a>
+        </nav>
+        <a class="btn btn-accent" href="#agendar">Agendar consulta</a>
       </div>
     </header>
     <main id="conteudo">
-      <section class="demo-hero">
+      <section class="vhero is-light" aria-labelledby="hero-t">
+        <picture><img src="../assets/demos/clinica/hero.webp" srcset="../assets/demos/clinica/hero-900.webp 900w, ../assets/demos/clinica/hero.webp 1600w" sizes="100vw" width="1600" height="900" alt="Recepção de clínica clara e acolhedora, com balcão de madeira clara, poltronas, plantas e luz natural entrando pela janela" fetchpriority="high" decoding="async"></picture>
         <div class="wrap">
-          <p class="eyebrow">Clínica · Demonstração</p>
-          <h1>Cuidado próximo, com a agenda em ordem.</h1>
-          <p>Uma demonstração de site para clínica: apresentação da equipe, horários, pedido de agendamento e um assistente para as perguntas do dia a dia.</p>
+          <span class="fict-chip on-light">Clínica fictícia · Demonstração</span>
+          <h1 id="hero-t">Cuidado próximo, com a <em>agenda em ordem</em>.</h1>
+          <p class="lead">Um exemplo de site para clínica: o espaço, a equipe, os horários, um assistente para dúvidas do dia a dia e o pedido de agendamento em poucos toques.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="#agendar">Pedir um horário</a>
-            <a class="btn btn-secondary" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20cl%C3%ADnica%20no%20site%20da%20Ao%20Lado%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer">Falar com a Ao Lado sobre este modelo</a>
+            <a class="btn btn-accent" href="#agendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg> Pedir um horário</a>
+            <a class="btn btn-outline" href="#assistente-clinica">Tirar uma dúvida</a>
           </div>
+          <ul class="hero-meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Seg a sex · 8h às 18h</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Brasília · endereço fictício</li>
+          </ul>
         </div>
       </section>
-      <section class="demo-section" id="equipe">
-        <div class="wrap">
-          <h2>Equipe</h2>
-          <div class="demo-grid cols-3">
-            <article class="person"><div class="avatar">AM</div><h3>Ana Martins</h3><p>Clínica geral · manhãs</p></article>
-            <article class="person"><div class="avatar">RL</div><h3>Rafael Lima</h3><p>Clínica geral · tardes</p></article>
-            <article class="person"><div class="avatar">CS</div><h3>Camila Souza</h3><p>Recepção e encaminhamento</p></article>
-          </div>
-        </div>
-      </section>
-      <section class="demo-section" id="horarios">
-        <div class="wrap">
-          <h2>Funcionamento</h2>
-          <div class="demo-grid cols-2">
-            <article class="info-card"><h3>Segunda a sexta</h3><p>8h às 18h, com intervalo de 12h às 13h.</p></article>
-            <article class="info-card"><h3>Sábado</h3><p>8h às 12h, conforme a agenda da semana.</p></article>
+
+      <section class="vsection" id="espaco">
+        <div class="wrap vsplit">
+          <figure class="vmedia" style="margin:0;"><img src="../assets/demos/clinica/consultorio.webp" width="800" height="600" alt="Consultório iluminado com mesa de madeira clara, estetoscópio, maca e parede verde-sálvia" loading="lazy" decoding="async"></figure>
+          <div>
+            <div class="vhead" style="margin-bottom:0;">
+              <p class="eyebrow">O espaço</p>
+              <h2>Um ambiente calmo, pensado para quem chega.</h2>
+              <p>Em um site real, esta seção mostra fotos do espaço de verdade e explica como é a primeira consulta.</p>
+            </div>
+            <ul class="vlist">
+              <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><div><strong>Agendamento simples</strong><span>Pedido de horário pelo site ou pelo WhatsApp.</span></div></li>
+              <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><strong>Respostas rápidas</strong><span>Um assistente tira dúvidas frequentes a qualquer hora.</span></div></li>
+              <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><strong>Informação clara</strong><span>Horários, preparo e orientações em um só lugar.</span></div></li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="demo-section" id="assistente-clinica">
+      <section class="vsection tint" id="equipe">
         <div class="wrap">
-          <h2>Assistente da recepção</h2>
-          <p class="lede" style="margin:0 0 1rem;color:var(--texto-suave);">Uma demonstração de chatbot para perguntas frequentes da clínica. As respostas são prontas e não agendam de verdade.</p>
-          <div class="chat-app" style="min-height:22rem;">
-            <div class="chat-app-head">Clara Saúde<span>Demonstração de atendimento</span></div>
+          <div class="vhead">
+            <p class="eyebrow">Equipe</p>
+            <h2>Quem cuida de você</h2>
+            <p>Nomes fictícios, só para mostrar o modelo. Em um projeto real, entram as fotos e os registros profissionais da equipe.</p>
+          </div>
+          <div class="demo-grid cols-3 team">
+            <article class="person"><div class="avatar">AM</div><h3>Ana Martins</h3><p>Clínica geral · manhãs</p></article>
+            <article class="person"><div class="avatar">RL</div><h3>Rafael Lima</h3><p>Clínica geral · tardes</p></article>
+            <article class="person"><div class="avatar">CS</div><h3>Camila Souza</h3><p>Recepção e encaminhamento</p></article>
+          </div>
+          <div class="hours" id="horarios">
+            <div><strong>Segunda a sexta</strong><span>8h às 18h · intervalo de 12h às 13h</span></div>
+            <div><strong>Sábado</strong><span>8h às 12h, conforme a agenda da semana</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="vsection" id="assistente-clinica">
+        <div class="wrap vsplit media-right">
+          <figure class="vmedia" style="margin:0;"><img src="../assets/demos/clinica/celular.webp" width="800" height="600" alt="Mãos segurando um celular com uma conversa de mensagens, em uma sala de espera aconchegante" loading="lazy" decoding="async"></figure>
+          <div>
+            <div class="vhead" style="margin-bottom:1.25rem;">
+              <p class="eyebrow">Assistente da recepção</p>
+              <h2>Dúvidas respondidas, sem fila no telefone.</h2>
+              <p>Uma demonstração de chatbot para perguntas frequentes. As respostas são prontas e não agendam de verdade.</p>
+            </div>
+            <div class="chat-app">
+            <div class="chat-app-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div>Clara Saúde<span>Demonstração de atendimento</span></div></div>
             <div class="chat-log" id="chat-log" aria-live="polite"></div>
             <form class="chat-form" id="chat-form">
               <label for="chat-input" style="position:absolute;left:-999px;">Sua mensagem</label>
@@ -95,13 +129,22 @@
             </form>
           </div>
           <div class="suggestions" id="chat-suggestions"></div>
+          </div>
         </div>
       </section>
-      <section class="demo-section" id="agendar">
-        <div class="wrap">
-          <h2>Agendar consulta</h2>
-          <p class="lede" style="margin:0 0 1rem;color:var(--texto-suave);">Este formulário não envia dados a um servidor. Na demonstração, você só vê a confirmação na tela.</p>
-          <form class="demo-form" data-demo-form>
+
+      <section class="vsection tint" id="agendar">
+        <div class="wrap vsplit">
+          <div class="vhead" style="margin-bottom:0;">
+            <p class="eyebrow">Agendamento</p>
+            <h2>Peça seu horário em menos de um minuto.</h2>
+            <p>A clínica recebe o pedido e confirma com você. Nesta demonstração, nada é enviado — você só vê a confirmação na tela.</p>
+            <div class="btn-row" style="margin-top:1.4rem;">
+              <a class="btn btn-outline" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20cl%C3%ADnica%20no%20site%20da%20Ao%20Lado%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.85 14.07c-.25.71-1.49 1.35-2.07 1.4-.53.05-1.2.07-1.94-.12-.45-.12-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.3-4.7-.16-.21-1.28-1.7-1.28-3.24s.79-2.3 1.1-2.62c.25-.26.66-.38 1.06-.38h.76c.25 0 .58-.07.9.7.33.79 1.12 2.74 1.22 2.94.1.2.16.45.03.7-.12.26-.2.41-.39.64-.2.21-.41.48-.58.64-.2.21-.4.43-.17.82.22.38.99 1.63 2.13 2.64 1.47 1.3 2.67 1.71 3.08 1.91.41.2.65.16.89-.1.25-.26 1.07-1.25 1.36-1.68.28-.42.57-.35.95-.2.38.14 2.42 1.14 2.83 1.35.41.2.68.31.78.48.1.18.1.99-.15 1.7z"/></svg> Falar com a Ao Lado sobre este modelo</a>
+            </div>
+          </div>
+          <div class="vform-card">
+            <form class="demo-form" data-demo-form>
             <label>Nome <input type="text" name="nome" required autocomplete="name"></label>
             <label>Telefone <input type="tel" name="tel" required autocomplete="tel"></label>
             <label>Preferência de dia
@@ -118,6 +161,7 @@
             <button class="btn btn-primary" type="submit">Enviar pedido</button>
             <p class="form-ok" role="status">Pedido registrado nesta demonstração. Em um projeto real, isso chegaria à clínica — por formulário, e-mail ou WhatsApp.</p>
           </form>
+          </div>
         </div>
       </section>
     </main>
@@ -125,6 +169,7 @@
       <div class="wrap">
         <p>Clara Saúde · Demonstração da Ao Lado · Brasília</p>
         <a href="../index.html">aolado.com.br</a>
+        <p class="credit">Imagens ilustrativas criadas para esta demonstração. Pessoas, lugares e marcas mostrados não existem.</p>
       </div>
     </footer>
     <a class="wa-float" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20da%20cl%C3%ADnica%20no%20site%20da%20Ao%20Lado%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.85 14.07c-.25.71-1.49 1.35-2.07 1.4-.53.05-1.2.07-1.94-.12-.45-.12-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.3-4.7-.16-.21-1.28-1.7-1.28-3.24s.79-2.3 1.1-2.62c.25-.26.66-.38 1.06-.38h.76c.25 0 .58-.07.9.7.33.79 1.12 2.74 1.22 2.94.1.2.16.45.03.7-.12.26-.2.41-.39.64-.2.21-.41.48-.58.64-.2.21-.4.43-.17.82.22.38.99 1.63 2.13 2.64 1.47 1.3 2.67 1.71 3.08 1.91.41.2.65.16.89-.1.25-.26 1.07-1.25 1.36-1.68.28-.42.57-.35.95-.2.38.14 2.42 1.14 2.83 1.35.41.2.68.31.78.48.1.18.1.99-.15 1.7z"/></svg><span>Falar no WhatsApp</span></a>

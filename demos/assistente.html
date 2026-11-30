@@ -13,7 +13,7 @@
     <link rel="shortcut icon" href="../favicon.ico">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
-    <meta name="theme-color" content="#3F6F64">
+    <meta name="theme-color" content="#3f6f64">
     <meta name="color-scheme" content="light">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
@@ -31,9 +31,10 @@
     <meta name="twitter:image" content="https://aolado.com.br/assets/og-image.png">
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/demos.css">
-
+    <link rel="stylesheet" href="../css/demos-visual.css">
+    <link rel="preload" as="image" href="../assets/demos/assistente/hero-900.webp" imagesrcset="../assets/demos/assistente/hero-900.webp 900w, ../assets/demos/assistente/hero.webp 1600w" imagesizes="100vw" fetchpriority="high">
   </head>
-  <body>
+  <body class="vdemo v-ass">
     <div class="demo-banner">
       <div class="wrap">
         <p><strong>Demonstração da Ao Lado.</strong> Projeto fictício — não representa um cliente real nem resultados obtidos.</p>
@@ -43,23 +44,55 @@
         </div>
       </div>
     </div>
-    <header class="site-header" style="position:relative;">
+    <header class="site-header">
       <div class="wrap header-inner">
         <a class="logo" href="../index.html"><img src="../assets/logo-completo.svg" width="207" height="46" alt="Ao Lado"></a>
+        <a class="btn btn-accent" href="#testar" style="min-height:2.6rem;padding:0.55rem 1rem;margin-left:auto;">Testar agora</a>
       </div>
     </header>
     <main id="conteudo">
-      <section class="demo-hero">
+      <section class="vhero" aria-labelledby="hero-t">
+        <picture><img src="../assets/demos/assistente/hero.webp" srcset="../assets/demos/assistente/hero-900.webp 900w, ../assets/demos/assistente/hero.webp 1600w" sizes="100vw" width="1600" height="900" alt="Dona de um pequeno café sorrindo enquanto responde mensagens no celular, atrás do balcão de madeira com plantas e prateleiras ao fundo" fetchpriority="high" decoding="async"></picture>
         <div class="wrap">
-          <p class="eyebrow">Assistente · Demonstração</p>
-          <h1>Teste o assistente da Ao Lado.</h1>
-          <p>Este chat responde com textos prontos sobre as soluções da agência. Não consulta sistemas, não agenda de verdade e não substitui uma conversa humana. Para um papo real, use o WhatsApp.</p>
+          <span class="fict-chip">Assistente · Demonstração</span>
+          <h1 id="hero-t">Seu atendimento <em>respondendo</em>, mesmo quando você está ocupado.</h1>
+          <p class="lead">Teste um assistente com respostas prontas sobre as soluções da Ao Lado. Ele não consulta sistemas, não agenda de verdade e não substitui uma conversa humana.</p>
+          <div class="btn-row">
+            <a class="btn btn-accent" href="#testar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Testar o assistente</a>
+            <a class="btn btn-glass" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20assistente%20e%20os%20chatbots%20da%20Ao%20Lado." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.85 14.07c-.25.71-1.49 1.35-2.07 1.4-.53.05-1.2.07-1.94-.12-.45-.12-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.3-4.7-.16-.21-1.28-1.7-1.28-3.24s.79-2.3 1.1-2.62c.25-.26.66-.38 1.06-.38h.76c.25 0 .58-.07.9.7.33.79 1.12 2.74 1.22 2.94.1.2.16.45.03.7-.12.26-.2.41-.39.64-.2.21-.41.48-.58.64-.2.21-.4.43-.17.82.22.38.99 1.63 2.13 2.64 1.47 1.3 2.67 1.71 3.08 1.91.41.2.65.16.89-.1.25-.26 1.07-1.25 1.36-1.68.28-.42.57-.35.95-.2.38.14 2.42 1.14 2.83 1.35.41.2.68.31.78.48.1.18.1.99-.15 1.7z"/></svg> Falar com uma pessoa</a>
+          </div>
         </div>
       </section>
-      <section class="demo-section" style="padding-top:0;">
+
+      <section class="vsection" id="usos">
         <div class="wrap">
-          <div class="chat-app">
-            <div class="chat-app-head">Assistente da Ao Lado<span>Demonstração com respostas prontas</span></div>
+          <div class="vhead">
+            <p class="eyebrow">Onde um assistente ajuda</p>
+            <h2>Menos mensagens repetidas. Mais tempo para o que importa.</h2>
+            <p>Exemplos de uso para pequenos negócios. As imagens são ilustrativas.</p>
+          </div>
+          <div class="vgrid cols-3">
+            <article class="icard">
+              <div class="media"><img src="../assets/demos/assistente/duvidas.webp" width="800" height="600" alt="Pessoa deitada no sofá à noite conversando por mensagens no celular, com abajur aceso ao fundo" loading="lazy" decoding="async"></div>
+              <div class="body"><h3>Dúvidas frequentes</h3><p>Horários, preços, endereço e “vocês atendem tal coisa?” — respondidos na hora, até de madrugada.</p></div>
+            </article>
+            <article class="icard">
+              <div class="media"><img src="../assets/demos/assistente/agenda.webp" width="800" height="600" alt="Balcão de recepção de salão de beleza com celular mostrando uma agenda, caderno de horários e planta" loading="lazy" decoding="async"></div>
+              <div class="body"><h3>Pedidos de horário</h3><p>O assistente coleta o que precisa e encaminha para a equipe confirmar.</p></div>
+            </article>
+            <article class="icard">
+              <div class="media"><img src="../assets/demos/assistente/pedidos.webp" width="800" height="600" alt="Balcão de padaria com pães e croissants na vitrine, celular com conversa aberta e mãos amarrando um saco de papel" loading="lazy" decoding="async"></div>
+              <div class="body"><h3>Pedidos e encomendas</h3><p>Recebe o pedido organizado, para o seu time só separar e entregar.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="vsection tint" id="testar">
+        <div class="wrap chat-wrap">
+          <div>
+            <div class="chat-app">
+            <div class="chat-app-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><div>Assistente da Ao Lado<span>Demonstração com respostas prontas</span></div></div>
             <div class="chat-log" id="chat-log" aria-live="polite"></div>
             <form class="chat-form" id="chat-form">
               <label class="wa-float-sr" for="chat-input" style="position:absolute;left:-999px;">Sua mensagem</label>
@@ -68,9 +101,17 @@
             </form>
           </div>
           <div class="suggestions" id="chat-suggestions"></div>
-          <p class="note">Quando um chatbot for ligado no WhatsApp da Ao Lado, este será o caminho natural para testá-lo também lá. Por enquanto, a demonstração funciona aqui.</p>
-          <div class="btn-row" style="margin-top:1.25rem;">
-            <a class="btn btn-primary" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20assistente%20e%20os%20chatbots%20da%20Ao%20Lado." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.85 14.07c-.25.71-1.49 1.35-2.07 1.4-.53.05-1.2.07-1.94-.12-.45-.12-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.3-4.7-.16-.21-1.28-1.7-1.28-3.24s.79-2.3 1.1-2.62c.25-.26.66-.38 1.06-.38h.76c.25 0 .58-.07.9.7.33.79 1.12 2.74 1.22 2.94.1.2.16.45.03.7-.12.26-.2.41-.39.64-.2.21-.41.48-.58.64-.2.21-.4.43-.17.82.22.38.99 1.63 2.13 2.64 1.47 1.3 2.67 1.71 3.08 1.91.41.2.65.16.89-.1.25-.26 1.07-1.25 1.36-1.68.28-.42.57-.35.95-.2.38.14 2.42 1.14 2.83 1.35.41.2.68.31.78.48.1.18.1.99-.15 1.7z"/></svg> Continuar no WhatsApp</a>
+          </div>
+          <div>
+            <div class="vhead" style="margin-bottom:0;">
+              <p class="eyebrow">Teste aqui</p>
+              <h2>Pergunte como faria um cliente.</h2>
+              <p>Experimente perguntar sobre sites, chatbots, QR Codes, planos ou o diagnóstico gratuito. Use as sugestões abaixo do chat se preferir.</p>
+            </div>
+            <p class="note">Quando um chatbot for ligado no WhatsApp da Ao Lado, este será o caminho natural para testá-lo também lá. Por enquanto, a demonstração funciona aqui.</p>
+            <div class="btn-row" style="margin-top:1.25rem;">
+              <a class="btn btn-accent" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20assistente%20e%20os%20chatbots%20da%20Ao%20Lado." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.85 14.07c-.25.71-1.49 1.35-2.07 1.4-.53.05-1.2.07-1.94-.12-.45-.12-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.3-4.7-.16-.21-1.28-1.7-1.28-3.24s.79-2.3 1.1-2.62c.25-.26.66-.38 1.06-.38h.76c.25 0 .58-.07.9.7.33.79 1.12 2.74 1.22 2.94.1.2.16.45.03.7-.12.26-.2.41-.39.64-.2.21-.41.48-.58.64-.2.21-.4.43-.17.82.22.38.99 1.63 2.13 2.64 1.47 1.3 2.67 1.71 3.08 1.91.41.2.65.16.89-.1.25-.26 1.07-1.25 1.36-1.68.28-.42.57-.35.95-.2.38.14 2.42 1.14 2.83 1.35.41.2.68.31.78.48.1.18.1.99-.15 1.7z"/></svg> Continuar no WhatsApp</a>
+            </div>
           </div>
         </div>
       </section>
@@ -79,6 +120,7 @@
       <div class="wrap">
         <p>Assistente virtual · Demonstração da Ao Lado</p>
         <a href="../index.html">aolado.com.br</a>
+        <p class="credit">Imagens ilustrativas criadas para esta demonstração. Pessoas, lugares e marcas mostrados não existem.</p>
       </div>
     </footer>
     <a class="wa-float" href="https://wa.me/5561983073456?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20assistente%20e%20os%20chatbots%20da%20Ao%20Lado." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.85 14.07c-.25.71-1.49 1.35-2.07 1.4-.53.05-1.2.07-1.94-.12-.45-.12-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.3-4.7-.16-.21-1.28-1.7-1.28-3.24s.79-2.3 1.1-2.62c.25-.26.66-.38 1.06-.38h.76c.25 0 .58-.07.9.7.33.79 1.12 2.74 1.22 2.94.1.2.16.45.03.7-.12.26-.2.41-.39.64-.2.21-.41.48-.58.64-.2.21-.4.43-.17.82.22.38.99 1.63 2.13 2.64 1.47 1.3 2.67 1.71 3.08 1.91.41.2.65.16.89-.1.25-.26 1.07-1.25 1.36-1.68.28-.42.57-.35.95-.2.38.14 2.42 1.14 2.83 1.35.41.2.68.31.78.48.1.18.1.99-.15 1.7z"/></svg><span>Falar no WhatsApp</span></a>
