@@ -185,6 +185,7 @@
 }
 
 .demo-site-footer a { color: var(--pedra); text-decoration: none; font-family: var(--fonte-sans); font-weight: 500; }
+.demo-site-footer a[href^="mailto:"] { flex-basis: 100%; overflow-wrap: anywhere; }
 .demo-site-footer a:hover { color: var(--argila); }
 
 /* Clínica */

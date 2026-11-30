@@ -1069,7 +1069,7 @@ body.nav-open { overflow: hidden; }
 }
 
 .cta .phone {
-  display: inline-block;
+  display: block;
   margin-top: 0.75rem;
   font-family: var(--fonte-sans);
   font-weight: 550;
@@ -1077,7 +1077,10 @@ body.nav-open { overflow: hidden; }
   color: var(--pedra);
   text-decoration: none;
   letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
 }
+
+.cta .phone + .phone { margin-top: 0.35rem; }
 
 .cta .phone:hover { color: #fff; }
 
@@ -1117,9 +1120,13 @@ body.nav-open { overflow: hidden; }
 .footer-meta .soon {
   display: block;
   margin-top: 0.35rem;
-  color: rgba(242, 239, 233, 0.55);
+  color: rgba(242, 239, 233, 0.78);
   font-size: 0.88rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
 }
+
+.footer-meta a.soon:hover { color: var(--argila); }
 
 .footer-nav {
   display: flex;
