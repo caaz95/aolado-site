@@ -23,7 +23,7 @@
     },
     {
       keys: ["preço", "preco", "valor", "quanto", "plano", "investimento"],
-      text: "O plano Essencial começa a partir de R$ 800 para montar, com manutenção a partir de R$ 150 por mês. Planos de automação e projetos personalizados são orçados depois do diagnóstico, que é gratuito."
+      text: "O plano Essencial começa a partir de R$ 800 para montar, com manutenção a partir de R$ 150 por mês. O Inteligente começa a partir de R$ 2.800. O Personalizado é sob orçamento, a partir de R$ 5.500. O diagnóstico é gratuito."
     },
     {
       keys: ["prazo", "tempo", "demora"],
